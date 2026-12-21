@@ -1,10 +1,17 @@
 ---
-title: "ESO prijungimas ir galios didinimas: pasiruošimas ir darbų eiga"
-description: "Kada kreiptis į ESO, kokius duomenis paruošti ir kaip suderinti instaliacijos darbus, matavimus bei rangovo aktą."
+title: "ESO galios didinimas ir prijungimas: darbų eiga ir rangovo aktas"
+description: "Elektros galios didinimas ir ESO prijungimas: kada kreiptis į ESO, ką paruošti, kokie instaliacijos darbai reikalingi ir kam skirtas rangovo aktas."
 date: "2025-06-15"
-dateModified: "2026-10-05"
+dateModified: "2026-12-21"
 tags: ["ESO","galios didinimas","elektros prijungimas","rangovo aktas","dokumentacija"]
 image: "/images/blog/eso-prijungimas-ir-galios-didinimas.jpg"
+faq:
+  - question: "Kiek kainuoja ESO galios didinimas?"
+    answer: "Bendros kainos nėra: ESO mokestis, vartotojo instaliacijos darbai, medžiagos ir matavimai priklauso nuo objekto bei prijungimo sąlygų. Aktualų ESO mokestį rodo ESO savitarnoje ir ESO svetainėje, o instaliacijos darbų apimtį galima įvertinti po apžiūros."
+  - question: "Ar galios didinimas yra tik didesnio automato įdėjimas?"
+    answer: "Ne. Prieš didinant galią vertinami įvadas, kabeliai, skydelis, įžeminimas ir apkrovos. Suveikiantis automatas savaime nereiškia, kad reikia daugiau galios: priežastis gali būti perkrauta grandinė, blogas kontaktas ar gedimas."
+  - question: "Ar Elstyga atlieka galios didinimo darbus Vilniuje?"
+    answer: "Turime teisę vykdyti darbus ESO tinkle, rengiame ir pateikiame ESO rangovo aktą, atliekame instaliacijos darbus bei matavimus. Dėl konkretaus objekto susisiekite telefonu arba per kontaktų formą."
 ---
 
 # ESO prijungimas ir galios didinimas: pasiruošimas ir darbų eiga

@@ -1,8 +1,8 @@
 ---
-title: "Elektros skydelio keitimas: požymiai ir procesas"
-description: "Elektros skydelio atnaujinimo požymiai, grandinių ir apsaugos įrenginių planavimas. Darbų eiga, matavimai ir pasiruošimas konsultacijai."
+title: "Elektros skydelio keitimas ir montavimas: požymiai, darbų eiga"
+description: "Elektros skydas ar skydelis: kada laikas atnaujinti, kaip planuojamos grandinės ir apsaugos, kokia darbų eiga ir matavimai. Skydelių montavimas Vilniuje."
 date: "2025-05-15"
-dateModified: "2026-10-05"
+dateModified: "2026-12-21"
 tags: ["elektros skydelis", "skydelio modernizavimas", "automatinis jungiklis", "RCD", "RCBO", "saugumas"]
 image: "/images/blog/elektros-skydelio-keitimas-kada-ir-kodel.jpg"
 ---
