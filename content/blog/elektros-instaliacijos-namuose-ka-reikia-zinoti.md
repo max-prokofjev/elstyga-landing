@@ -1,8 +1,8 @@
 ---
-title: "Elektros instaliacija namuose: planavimas ir atnaujinimas"
-description: "Elektros instaliacija namuose – nuo laidų keitimo iki elektros skydelio. Standartai (LST HD 60364) ir praktiniai patarimai."
+title: "Elektros instaliacija namuose: planavimas, atnaujinimas ir darbų eiga"
+description: "Elektros instaliacija namuose ir butuose: kada atnaujinti, kaip planuoti taškus ir skydelį, kokius dokumentus gauti. Instaliacijos darbai Vilniuje."
 date: "2025-01-15"
-dateModified: "2026-10-05"
+dateModified: "2026-12-21"
 tags: ["elektros instaliacija", "namų elektra", "saugumas", "laidų keitimas"]
 image: "/images/blog/elektros-instaliacijos-namuose-ka-reikia-zinoti.jpg"
 ---

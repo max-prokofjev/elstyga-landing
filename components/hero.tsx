@@ -34,9 +34,9 @@ export default function Hero() {
                             </div>
 
                             <h1 className="text-5xl md:text-6xl font-bold mb-6 text-white font-poppins tracking-tight">
-                                Elektros montavimo darbai
+                                Elektrikas Vilniuje
                                 <span className="block text-3xl md:text-4xl mt-2 text-blue-300 font-normal">
-                                    greitai, efektyviai, be rūpesčių
+                                    elektros darbai namams ir verslui
                                 </span>
                             </h1>
 
